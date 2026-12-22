@@ -1,0 +1,78 @@
+https://github.com/AlexsJones/llmfit
+https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF
+https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata
+
+!curl -fsSL https://llmfit.axjns.dev/install.sh | sh
+!nvidia-smi
+!llmfit fit --perfect -n 50
+
+=== System Specifications ===
+CPU: Intel(R) Xeon(R) CPU @ 2.00GHz (4 cores)
+Total RAM: 31.35 GB
+Available RAM: 29.86 GB
+RAM Bandwidth: ~29 GB/s (measured)
+Backend: CUDA
+GPU: Tesla T4 x2 (15.00 GB VRAM each = 30 GB total, 29.12 GB free, CUDA)
+  PCIe (GPU 0): Gen1 x16 (max Gen3 x16), the generation rises under load
+  PCIe (GPU 1): Gen1 x16 (max Gen3 x16), the generation rises under load
+
+(3587 models hidden — incompatible backend)
+
+=== Model Compatibility Analysis ===
+Found 50 compatible model(s)
+
+╭────────────┬─────────────────────────────────────────────────────────────────────────────────────────────┬───────────────────┬───────┬───────┬────────────┬────────────────┬──────┬───────────┬──────┬───────┬────────────┬─────────────╮
+│ Status     │ Model                                                                                       │ Provider          │ Size  │ Score │ tok/s est. │ Quant          │ Conf │ Runtime   │ Mode │ Mem % │ Context    │ Added to HF │
+├────────────┼─────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────┼───────┼───────┼────────────┼────────────────┼──────┼───────────┼──────┼───────┼────────────┼─────────────┤
+│ 🟢 Perfect │ saidutta69/DeepSeek-R1-Qwen3-8B-heretic                                                     │ saidutta69        │ 8.2B  │ 95    │ 21.5       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 34.1% │ 131k       │ 2026-10-08  │
+│ 🟢 Perfect │ Sohailhosseini/Qwen3.5-9B-DeepSeek-V4-Flash-AWQ-W4A16                                       │ sohailhosseini    │ 8.2B  │ 94    │ 42.9       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 16.2% │ 262k       │ 2026-08-21  │
+│ 🟢 Perfect │ letechlead/MiMo-V2.6-Distill-Qwen-9B-INT4-W4A16-AutoRound                                   │ letechlead        │ 8.2B  │ 94    │ 42.9       │ AutoRound-4bit │ est  │ vLLM      │ GPU  │ 18.7% │ 262k→203k  │ 2026-09-22  │
+│ 🟢 Perfect │ divagr1925/Qwen3.5-4B-Qwenputer-Filesystem                                                  │ divagr1925        │ 11.1B │ 94    │ 15.9       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 41.7% │ 262k       │ 2026-10-20  │
+│ 🟢 Perfect │ pragmaticcs/Triumvirate-Qwopus-MiMo-Ornith-9B-Coder-W4A16-AWQ                               │ pragmaticcs       │ 9.0B  │ 94    │ 39.3       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 19.9% │ 262k→200k  │ 2026-11-20  │
+│ 🟢 Perfect │ nemozxy123/Huihui-Qwen3-VL-8B-Thinking-abliterated-AWQ-W4A16                                │ nemozxy123        │ 8.2B  │ 94    │ 43.0       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 19.1% │ 262k→180k  │ 2026-05-30  │
+│ 🟢 Perfect │ CoreWorxLab/Qwen3.6-27B-Claude-Opus-Reasoning-Distill-v2-int4-AutoRound                     │ coreworxlab       │ 24.4B │ 94    │ 14.5       │ AutoRound-4bit │ est  │ vLLM      │ GPU  │ 43.9% │ 262k       │ 2026-05-02  │
+│ 🟢 Perfect │ hakim78/DeepSeek-R1-Distill-Qwen-8B-Abliterated                                             │ hakim78           │ 7.6B  │ 93    │ 23.1       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 29.8% │ 131k       │ 2026-06-03  │
+│ 🟢 Perfect │ quant-mind/Huihui-Qwen3-VL-8B-Instruct-abliterated-AWQ-int4                                 │ quant-mind        │ 9.0B  │ 93    │ 39.2       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 20.4% │ 262k→177k  │ 2026-06-18  │
+│ 🟢 Perfect │ Goekdeniz-Guelmez/Josiefied-DeepSeek-R1-0528-Qwen3-8B-abliterated-v1                        │ goekdeniz-guelmez │ 8.2B  │ 93    │ 21.5       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 34.1% │ 131k       │ 2025-05-29  │
+│ 🟢 Perfect │ cyankiwi/MiMo-V2.6-Distill-Qwen-9B-AWQ-BF16-INT4                                            │ cyankiwi          │ 9.4B  │ 93    │ 37.4       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 20.7% │ 262k→198k  │ 2026-09-24  │
+│ 🟢 Perfect │ deepseek-ai/DeepSeek-R1-0528-Qwen3-8B                                                       │ DeepSeek          │ 8.2B  │ 93    │ 21.5       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 34.1% │ 131k       │ 2025-05-29  │
+│ 🟢 Perfect │ heseltiNe/barrier-free-fine-tuning_deepseek-r1-0528-qwen3-8B_alpaca                         │ heseltine         │ 8.2B  │ 93    │ 21.5       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 34.1% │ 131k       │ 2025-07-05  │
+│ 🟢 Perfect │ unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF                                                      │ unsloth           │ 8.2B  │ 93    │ 21.5       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 34.1% │ 131k       │ 2025-05-29  │
+│ 🟢 Perfect │ Sharunkrish/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-AWQ                                        │ sharunkrish       │ 7.6B  │ 93    │ 46.2       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 15.8% │ 32k        │ 2026-10-09  │
+│ 🟢 Perfect │ Vishva007/Qwen3-VL-8B-Instruct-W4A16-AutoRound-AWQ                                          │ vishva007         │ 8.2B  │ 93    │ 43.0       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 19.1% │ 262k→180k  │ 2026-02-07  │
+│ 🟢 Perfect │ cyankiwi/Qwen3-VL-8B-Instruct-AWQ-4bit                                                      │ cyankiwi          │ 8.2B  │ 93    │ 43.0       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 19.1% │ 262k→180k  │ 2025-10-14  │
+│ 🟢 Perfect │ mattbucci/gemma-4-12B-AWQ                                                                   │ mattbucci         │ 12.0B │ 93    │ 29.4       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 31.6% │ 262k→62k   │ 2026-06-07  │
+│ 🟢 Perfect │ np-deploys/Qwen3-VL-8B-Instruct-W4A16-AutoRound-GPTQ                                        │ np-deploys        │ 8.2B  │ 93    │ 43.0       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 19.1% │ 262k→180k  │ 2026-03-13  │
+│ 🟢 Perfect │ sitatech/Qwen3-VL-8B-Instruct-GPTQ-Int4                                                     │ sitatech          │ 8.8B  │ 93    │ 40.1       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 20.0% │ 262k→178k  │ 2026-02-05  │
+│ 🟢 Perfect │ tencent/WeMM-Ecom-9B-GPTQ                                                                   │ tencent           │ 9.4B  │ 93    │ 37.4       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 20.7% │ 262k→198k  │ 2026-11-23  │
+│ 🟢 Perfect │ Qwen/Qwen2.5-Coder-7B-Instruct-AWQ                                                          │ Alibaba           │ 7.6B  │ 93    │ 46.2       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 15.8% │ 32k        │ 2024-09-20  │
+│ 🟢 Perfect │ Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4                                                    │ Alibaba           │ 7.6B  │ 93    │ 46.2       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 15.8% │ 32k        │ 2024-09-20  │
+│ 🟢 Perfect │ unsloth/DeepSeek-R1-0528-Qwen3-8B-unsloth-bnb-4bit                                          │ unsloth           │ 8.4B  │ 93    │ 21.0       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 34.7% │ 524k→146k  │ 2025-05-29  │
+│ 🟢 Perfect │ nemozxy123/Huihui-Qwen3.5-9B-abliterated-AWQ-4bit                                           │ nemozxy123        │ 9.6B  │ 93    │ 36.6       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 18.5% │ 262k       │ 2026-05-26  │
+│ 🟢 Perfect │ QuantTrio/Qwen3.5-9B-AWQ                                                                    │ quanttrio         │ 9.7B  │ 93    │ 36.5       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 18.6% │ 262k       │ 2026-07-07  │
+│ 🟢 Perfect │ TheUnderscore/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-W4A16-AWQ │ theunderscore     │ 9.7B  │ 93    │ 36.5       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 18.6% │ 262k       │ 2026-09-15  │
+│ 🟢 Perfect │ cyankiwi/Llama-3.1-8B-Instruct-AWQ-INT4                                                     │ cyankiwi          │ 8.5B  │ 93    │ 41.6       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 19.1% │ 131k       │ 2026-05-12  │
+│ 🟢 Perfect │ QuantTrio/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-v2-AWQ                            │ quanttrio         │ 27.8B │ 93    │ 12.7       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 49.6% │ 262k→245k  │ 2026-03-30  │
+│ 🟢 Perfect │ codgician/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-GPTQ-int4                         │ codgician         │ 27.8B │ 93    │ 12.7       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 49.6% │ 262k→245k  │ 2026-03-10  │
+│ 🟢 Perfect │ divagr1925/QwenPU                                                                           │ divagr1925        │ 13.4B │ 93    │ 13.2       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 53.1% │ 262k→86k   │ 2026-10-31  │
+│ 🟢 Perfect │ braindao/DeepSeek-R1-Distill-Qwen-7B-Reflective                                             │ braindao          │ 7.6B  │ 92    │ 23.1       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 29.8% │ 131k       │ 2025-02-26  │
+│ 🟢 Perfect │ deepseek-ai/DeepSeek-R1-Distill-Qwen-7B                                                     │ DeepSeek          │ 7.6B  │ 92    │ 23.1       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 29.8% │ 131k       │ 2025-01-20  │
+│ 🟢 Perfect │ huihui-ai/DeepSeek-R1-Distill-Qwen-7B-abliterated-v2                                        │ huihui-ai         │ 7.6B  │ 92    │ 23.1       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 29.8% │ 131k       │ 2025-01-31  │
+│ 🟢 Perfect │ Vishva007/Qwen3.5-9B-W4A16-AutoRound                                                        │ vishva007         │ 8.2B  │ 92    │ 42.9       │ AutoRound-4bit │ est  │ vLLM      │ GPU  │ 16.2% │ 262k       │ 2026-09-20  │
+│ 🟢 Perfect │ cpatonn/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-AWQ-4bit                            │ cpatonn           │ 28.6B │ 92    │ 12.3       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 50.9% │ 262k→239k  │ 2026-04-01  │
+│ 🟢 Perfect │ Qwen/Qwen2.5-VL-7B-Instruct-AWQ                                                             │ Alibaba           │ 8.3B  │ 92    │ 42.4       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 16.9% │ 128k       │ 2025-02-15  │
+│ 🟢 Perfect │ hfl/Qwen2.5-VL-7B-Instruct-GPTQ-Int4                                                        │ hfl               │ 8.3B  │ 92    │ 42.4       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 16.9% │ 128k       │ 2025-02-24  │
+│ 🟢 Perfect │ cpatonn/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-v2-AWQ-4bit                         │ cpatonn           │ 29.2B │ 92    │ 12.1       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 52.0% │ 262k→234k  │ 2026-04-01  │
+│ 🟢 Perfect │ quocbao747/Ornith-1.5-9B-AWQ-W4A16-g128                                                     │ quocbao747        │ 9.4B  │ 92    │ 37.4       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 20.7% │ 262k→198k  │ 2026-08-31  │
+│ 🟢 Perfect │ unsloth/DeepSeek-R1-Distill-Qwen-7B-unsloth-bnb-4bit                                        │ unsloth           │ 7.8B  │ 92    │ 22.7       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 30.3% │ 131k       │ 2025-01-20  │
+│ 🟢 Perfect │ RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16                                         │ redhatai          │ 8.0B  │ 92    │ 43.8       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 18.4% │ 131k       │ 2024-07-26  │
+│ 🟢 Perfect │ dahara1/llama3.1-8b-Instruct-awq                                                            │ dahara1           │ 8.0B  │ 92    │ 43.8       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 18.4% │ 131k       │ 2024-07-26  │
+│ 🟢 Perfect │ hugging-quants/Meta-Llama-3.1-8B-Instruct-AWQ-INT4                                          │ hugging-quants    │ 8.0B  │ 92    │ 43.8       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 18.4% │ 131k       │ 2024-07-19  │
+│ 🟢 Perfect │ hugging-quants/Meta-Llama-3.1-8B-Instruct-GPTQ-INT4                                         │ hugging-quants    │ 8.0B  │ 92    │ 43.8       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 18.4% │ 131k       │ 2024-07-24  │
+│ 🟢 Perfect │ shuyuej/Meta-Llama-3.1-8B-Instruct-GPTQ                                                     │ shuyuej           │ 8.0B  │ 92    │ 43.8       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 18.4% │ 131k       │ 2024-07-23  │
+│ 🟢 Perfect │ solidrust/Meta-Llama-3.1-8B-Instruct-abliterated-AWQ                                        │ solidrust         │ 8.0B  │ 92    │ 43.8       │ AWQ-4bit       │ est  │ vLLM      │ GPU  │ 18.4% │ 1048k→203k │ 2024-07-28  │
+│ 🟢 Perfect │ unsloth/DeepSeek-R1-Distill-Qwen-7B-bnb-4bit                                                │ unsloth           │ 7.8B  │ 92    │ 22.5       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 30.5% │ 131k       │ 2025-01-20  │
+│ 🟢 Perfect │ Jackrong/MLX-Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2-4bit                         │ jackrong          │ 8.2B  │ 92    │ 21.4       │ Q8_0           │ est  │ llama.cpp │ GPU  │ 31.2% │ 262k       │ 2026-03-19  │
+│ 🟢 Perfect │ MaziyarPanahi/Meta-Llama-3-8B-Instruct-GPTQ                                                 │ maziyarpanahi     │ 8.0B  │ 92    │ 43.8       │ GPTQ-Int4      │ est  │ vLLM      │ GPU  │ 18.4% │ 8k         │ 2024-04-19  │
+╰────────────┴─────────────────────────────────────────────────────────────────────────────────────────────┴───────────────────┴───────┴───────┴────────────┴────────────────┴──────┴───────────┴──────┴───────┴────────────┴─────────────╯
+  Note: tok/s values are baseline estimates; real runtime depends on engine/runtime.
